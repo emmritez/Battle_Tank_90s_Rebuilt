@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b0f17"/>
+    </radialGradient>
+    <linearGradient id="hull" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="55%" stop-color="#f5b700"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded App Icon Background -->
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="92" fill="none" stroke="#f5b700" stroke-width="6" stroke-opacity="0.35"/>
+
+  <!-- Subtle Tactical Crosshair -->
+  <circle cx="256" cy="256" r="175" fill="none" stroke="#38bdf8" stroke-width="3" stroke-dasharray="14 14" stroke-opacity="0.28"/>
+
+  <!-- Left & Right Tank Treads -->
+  <rect x="116" y="152" width="58" height="236" rx="14" fill="#1e293b" stroke="#475569" stroke-width="6"/>
+  <rect x="338" y="152" width="58" height="236" rx="14" fill="#1e293b" stroke="#475569" stroke-width="6"/>
+  <g fill="#64748b">
+    <rect x="122" y="176" width="46" height="14" rx="4"/>
+    <rect x="122" y="216" width="46" height="14" rx="4"/>
+    <rect x="122" y="256" width="46" height="14" rx="4"/>
+    <rect x="122" y="296" width="46" height="14" rx="4"/>
+    <rect x="122" y="336" width="46" height="14" rx="4"/>
+    <rect x="344" y="176" width="46" height="14" rx="4"/>
+    <rect x="344" y="216" width="46" height="14" rx="4"/>
+    <rect x="344" y="256" width="46" height="14" rx="4"/>
+    <rect x="344" y="296" width="46" height="14" rx="4"/>
+    <rect x="344" y="336" width="46" height="14" rx="4"/>
+  </g>
+
+  <!-- Main Golden Tank Hull -->
+  <rect x="164" y="168" width="184" height="204" rx="22" fill="url(#hull)" stroke="#fef08a" stroke-width="5"/>
+
+  <!-- Headlights -->
+  <rect x="182" y="160" width="28" height="14" rx="5" fill="#7dd3fc"/>
+  <rect x="302" y="160" width="28" height="14" rx="5" fill="#7dd3fc"/>
+
+  <!-- Gun Barrel -->
+  <rect x="234" y="64" width="44" height="146" rx="8" fill="url(#steel)" stroke="#e2e8f0" stroke-width="4"/>
+  <rect x="224" y="56" width="64" height="24" rx="6" fill="#475569" stroke="#cbd5e1" stroke-width="3"/>
+
+  <!-- Muzzle Spark -->
+  <circle cx="256" cy="46" r="10" fill="#fde047" opacity="0.9"/>
+
+  <!-- Turret Dome -->
+  <circle cx="256" cy="272" r="64" fill="#fde047" stroke="#b45309" stroke-width="8"/>
+  <circle cx="256" cy="272" r="26" fill="#38bdf8" stroke="#0c4a6e" stroke-width="5"/>
+  <circle cx="248" cy="264" r="8" fill="#e0f2fe" opacity="0.85"/>
+</svg>
